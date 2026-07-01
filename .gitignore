@@ -1,0 +1,12 @@
+node_modules
+.env
+.env.*
+!.env.example
+dist
+apps/server/data/uploads/*
+!apps/server/data/uploads/.gitkeep
+.DS_Store
+
+*.tsbuildinfo
+apps/web/vite.config.js
+apps/web/vite.config.d.ts

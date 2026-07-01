@@ -1,0 +1,16 @@
+{
+  "name": "infinite-white-space",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "concurrently -n server,web -c auto npm:dev:server npm:dev:web",
+    "dev:server": "npm --workspace @iws/server run dev",
+    "dev:web": "npm --workspace @iws/web run dev",
+    "build": "npm run build --workspaces",
+    "db:migrate": "npm --workspace @iws/server run db:migrate",
+    "admin:hash": "npm --workspace @iws/server run admin:hash"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
